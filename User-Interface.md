@@ -6,7 +6,7 @@ This page covers how the user interface of the bot works and the message flow be
 
 ### Query
 
-|User &lt;--------------------------------------&gt; Bot|Bot &lt;--------------------------------------&gt; Chn|
+|User &lt;-----------------------------------&gt; Bot|Bot &lt;-----------------------------------&gt; Chn|
 |:---:|:---:|
 |**/Query**<br>--------------------------------------&gt;||
 |**AskQuery**<br>&lt;--------------------------------------||
