@@ -6,7 +6,7 @@ This page covers how the user interface of the bot works and the message flow be
 
 ### Query
 
-|User &lt;-----------------------------------&gt; Bot|Bot &lt;-----------------------------------&gt; Chn|
+|User &lt;-----------------------------------&gt; Bot|Bot &lt;------------------------------&gt; Channel|
 |:---:|:---:|
 |*/Query*<br>--------------------------------------&gt;||
 |**AskQuery**<br>&lt;--------------------------------------||
@@ -17,7 +17,7 @@ This page covers how the user interface of the bot works and the message flow be
 
 ### Response
 
-|User &lt;-----------------------------------&gt; Bot|Bot &lt;-----------------------------------&gt; Chn|
+|User &lt;-----------------------------------&gt; Bot|Bot &lt;--------------------------------&gt; Target|
 |:---:|:---:|
 |*/Response*<br>--------------------------------------&gt;||
 |**AskTargetID**<br>&lt;--------------------------------------||
@@ -25,3 +25,5 @@ This page covers how the user interface of the bot works and the message flow be
 |**AskResponse**<br>&lt;--------------------------------------||
 |*Free Text (Response)*<br>--------------------------------------&gt;||
 |**AskConfirmResponse**<br>&lt;--------------------------------------||
+|*/Yes*<br>--------------------------------------&gt;||
+|**ConfirmResponse**<br>&lt;--------------------------------------|**BroadcastResponse**<br>--------------------------------------&gt;|
