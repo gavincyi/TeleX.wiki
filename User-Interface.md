@@ -27,3 +27,21 @@ This page covers how the user interface of the bot works and the message flow be
 |**AskConfirmResponse**<br>&lt;--------------------------------------||
 |*/Yes*<br>--------------------------------------&gt;||
 |**ConfirmResponse**<br>&lt;--------------------------------------|**BroadcastResponse**<br>--------------------------------------&gt;|
+
+<pre>
+-----------                          -----------
+|  User   |                          |   Bot   |
+-----------                          -----------
+    |             /Response               |
+    |------------------------------------>|
+    |
+    |
+    |
+    |
+    |
+
+     
+
+
+
+</pre>
